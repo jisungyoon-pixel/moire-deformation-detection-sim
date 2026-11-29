@@ -1,0 +1,6 @@
+item,value
+strain_rmse_microstrain,7.1
+first_alarm_step,20
+true_strain_at_alarm_microstrain,2000
+moire_period_before_mm,21.00
+moire_period_after_mm,19.81
